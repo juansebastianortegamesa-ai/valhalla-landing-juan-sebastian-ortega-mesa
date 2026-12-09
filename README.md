@@ -1,5 +1,6 @@
 # valhalla-landing-juan-sebastian-ortega-mesa
 VALHALLA Software — Landing Page
+CLAN RITCHIE
 
 Página web informativa y de captación de leads para VALHALLA Software, un servicio especializado en auditoría de código, detección de vulnerabilidades, control de deuda técnica y acompañamiento para equipos de desarrollo en Latinoamérica.
 

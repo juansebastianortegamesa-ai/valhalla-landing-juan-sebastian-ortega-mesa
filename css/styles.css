@@ -1,0 +1,38 @@
+root {
+/* Colores principales */
+--color-bg: #0D121C;
+--color-surface: #1C2333;
+--color-surface-alt: #252E42;
+--color-accent: #D6F98A;
+--color-accent-hover: #C5EB75;
+--color-on-accent: #0D121C;
+
+/* Colores de texto y estado */
+--color-text: #FFFFFF;
+--color-muted: #8A93A6;
+--color-error: #FF6B6B;
+--color-footer: #1E293B;
+
+/* Tipografía */
+--font-sans: "Inter", sans-serif;
+--font-display: "Inter", sans-serif;
+
+/* Radios de borde */
+--radius-pill: 9999px;
+--radius-card: 1.25rem;
+}
+
+html {
+scroll-behavior: smooth;
+background-color: var(--color-bg);
+color: var(--color-text);
+font-family: var(--font-sans);
+}
+
+.hero-backdrop {
+background-image: radial-gradient(
+ellipse at top,
+rgba(214, 249, 138, 0.12),
+transparent 65%
+);
+}
